@@ -358,3 +358,15 @@ body{font-family:"Avenir Next", "Segoe UI", Arial, sans-serif;color:#36596f}
   }
   body:not(.single-view):not(.compact-landscape):not(.expanded) .secondary-controls button>span:first-child {font-size:14px;}
 }
+
+
+/* V13: reducir solamente Anterior y Siguiente en computadora. */
+@media (min-width: 901px) and (hover: hover) and (pointer: fine) {
+  body:not(.single-view):not(.compact-landscape):not(.expanded) .toolbar > .nav-btn {
+    width:min(100%,136px);
+    justify-self:center;
+    min-height:30px;
+    padding:4px 6px;
+    border-radius:9px;
+  }
+}

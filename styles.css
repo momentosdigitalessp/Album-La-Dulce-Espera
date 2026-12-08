@@ -338,3 +338,23 @@ body{font-family:"Avenir Next", "Segoe UI", Arial, sans-serif;color:#36596f}
   }
   body:not(.single-view):not(.compact-landscape):not(.expanded) .secondary-controls button>span:first-child {font-size:15px;}
 }
+
+
+/* V12: cuatro botones ligeramente más compactos, exclusivamente en computadora.
+   Se mantienen las dos filas y no se altera la vista táctil. */
+@media (min-width: 901px) and (hover: hover) and (pointer: fine) {
+  body:not(.single-view):not(.compact-landscape):not(.expanded) .toolbar {
+    width:min(100%,470px);
+  }
+  body:not(.single-view):not(.compact-landscape):not(.expanded) .nav-btn {
+    min-height:34px;
+    padding:5px 6px;
+    border-radius:10px;
+  }
+  body:not(.single-view):not(.compact-landscape):not(.expanded) .secondary-controls button {
+    min-height:31px;
+    padding:4px 8px;
+    border-radius:9px;
+  }
+  body:not(.single-view):not(.compact-landscape):not(.expanded) .secondary-controls button>span:first-child {font-size:14px;}
+}

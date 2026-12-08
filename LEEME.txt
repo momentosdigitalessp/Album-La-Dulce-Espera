@@ -1,0 +1,9 @@
+LA DULCE ESPERA — V9 FINAL
+
+1. Descomprime el ZIP. Sube index.html, styles.css, app.js y la carpeta assets completa a la raíz del repositorio Album-La-Dulce-Espera.
+2. En Settings > Pages, selecciona Deploy from a branch, main, /(root), Save.
+3. Tras el despliegue, abre https://momentosdigitalessp.github.io/Album-La-Dulce-Espera/
+4. Para compartir por WhatsApp, pega el enlace y deja que se cargue la vista previa. Si se guarda una vista anterior, prueba con ?v=1.
+
+La foto de WhatsApp está en assets/preview-whatsapp.jpg (1200 x 630).
+Publica únicamente con autorización de las personas fotografiadas y los titulares de los derechos de la música.

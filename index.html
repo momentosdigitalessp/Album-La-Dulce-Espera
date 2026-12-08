@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#eef4f4">
+  <title>La dulce espera | Álbum fotográfico digital</title>
+  <meta property="og:title" content="La dulce espera | Álbum fotográfico digital">
+  <meta property="og:description" content="Álbum premium de maternidad · Momentos Digitales SP">
+  <meta name="description" content="La dulce espera · Un álbum de maternidad creado con amor por Momentos Digitales SP.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Momentos Digitales SP">
+  <meta property="og:url" content="https://momentosdigitalessp.github.io/Album-La-Dulce-Espera/">
+  <meta property="og:image" content="https://momentosdigitalessp.github.io/Album-La-Dulce-Espera/assets/preview-whatsapp.jpg?v=1">
+  <meta property="og:image:secure_url" content="https://momentosdigitalessp.github.io/Album-La-Dulce-Espera/assets/preview-whatsapp.jpg?v=1">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="La dulce espera · Fotografía de maternidad">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="La dulce espera | Álbum fotográfico digital">
+  <meta name="twitter:description" content="Álbum premium de maternidad · Momentos Digitales SP">
+  <meta name="twitter:image" content="https://momentosdigitalessp.github.io/Album-La-Dulce-Espera/assets/preview-whatsapp.jpg?v=1">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="assets/page-flip.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand"><strong>MOMENTOS DIGITALES SP</strong><small>ÁLBUM FOTOGRÁFICO DIGITAL</small></div>
+      <div class="edition">✦ EDICIÓN PREMIUM · RECUERDOS PARA SIEMPRE</div>
+    </header>
+    <main class="content">
+      <div class="intro">
+        <div class="eyebrow">✧ &nbsp; UNA HISTORIA PARA ATESORAR &nbsp; ✧</div>
+        <h1>La dulce espera</h1>
+        <p>Hay momentos que merecen vivirse una y otra vez.</p>
+      </div>
+      <section class="showcase" aria-label="Álbum fotográfico de maternidad">
+        <div class="book-slot" id="bookSlot"><div class="book-frame" id="bookFrame">
+          <div id="book"></div>
+        </div></div>
+        <p class="showcase-tip" id="tip">TOCA LA PORTADA PARA ABRIR TU ÁLBUM</p>
+      </section>
+      <nav class="toolbar" aria-label="Controles del álbum">
+        <button id="prev" class="nav-btn" disabled>← &nbsp; Anterior</button>
+        <div class="page-status" aria-live="polite">
+          <span id="pageLabel">PORTADA</span>
+          <span class="status-progress"><span id="progressLine"></span></span>
+          <span id="pageNumber">00 / 15</span>
+        </div>
+        <button id="next" class="nav-btn next">Siguiente &nbsp; →</button>
+      </nav>
+      <div class="secondary-controls">
+        <button id="music" aria-pressed="false"><span>♫</span> <span id="musicLabel">Activar música</span></button>
+        <i></i>
+        <button id="fullscreen"><span>⛶</span> <span id="fullLabel">Pantalla completa</span></button>
+      </div>
+      <audio id="soundtrack" src="assets/yellow.mp3" loop preload="none"></audio>
+    </main>
+    <footer>
+      <span>UNA CREACIÓN DE <strong>MOMENTOS DIGITALES SP</strong></span>
+      <span>HECHO PARA RECORDAR ✧</span>
+    </footer>
+  </div>
+</body>
+</html>

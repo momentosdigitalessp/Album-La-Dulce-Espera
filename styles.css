@@ -303,3 +303,38 @@ body{font-family:"Avenir Next", "Segoe UI", Arial, sans-serif;color:#36596f}
   body:not(.single-view):not(.compact-landscape):not(.expanded) .secondary-controls button {min-height:34px;padding:6px 10px;}
   body:not(.single-view):not(.compact-landscape):not(.expanded) footer {padding:3px 20px 7px;}
 }
+
+
+/* V11: controles de escritorio en dos filas centradas, como en celular.
+   Solo la distribución de los controles; se conserva el ajuste de tamaño V10. */
+@media (min-width: 901px) and (hover: hover) and (pointer: fine) {
+  body:not(.single-view):not(.compact-landscape):not(.expanded) .content {
+    grid-template-columns:minmax(0,1fr);
+    grid-template-rows:auto minmax(0,1fr) auto auto;
+    column-gap:0;
+    row-gap:0;
+  }
+  body:not(.single-view):not(.compact-landscape):not(.expanded) .toolbar {
+    grid-column:1;
+    grid-row:3;
+    justify-self:center;
+    width:min(100%,530px);
+    grid-template-columns:1fr .9fr 1fr;
+    gap:8px;
+    padding:0;
+  }
+  body:not(.single-view):not(.compact-landscape):not(.expanded) .nav-btn {
+    min-height:38px;padding:7px 6px;font-size:11px;border-radius:11px;
+  }
+  body:not(.single-view):not(.compact-landscape):not(.expanded) .secondary-controls {
+    grid-column:1;
+    grid-row:4;
+    justify-self:center;
+    padding:5px 0 2px;
+    gap:7px;
+  }
+  body:not(.single-view):not(.compact-landscape):not(.expanded) .secondary-controls button {
+    min-height:35px;padding:6px 9px;font-size:10px;border-radius:10px;
+  }
+  body:not(.single-view):not(.compact-landscape):not(.expanded) .secondary-controls button>span:first-child {font-size:15px;}
+}
